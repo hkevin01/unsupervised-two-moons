@@ -48,6 +48,12 @@ plots/
 *.pth
 checkpoints/
 
+# Allow README documentation images in docs/assets/ to be tracked
+!docs/
+!docs/assets/
+!docs/assets/*.png
+!docs/assets/*.jpg
+
 # OS
 .DS_Store
 Thumbs.db
